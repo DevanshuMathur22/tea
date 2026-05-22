@@ -1,10 +1,7 @@
 "use client"
 
-import Slider from "react-slick"
+import {useEffect,useState} from "react"
 import {Quote} from "lucide-react"
-
-import "slick-carousel/slick/slick.css"
-import "slick-carousel/slick/slick-theme.css"
 
 const testimonials=[
 {
@@ -46,40 +43,27 @@ quote:"PUSHAAN Tea is the perfect choice for healthy living. With natural ingred
 
 export function TestimonialSection(){
 
-const settings={
-dots:true,
-infinite:true,
-speed:700,
-slidesToShow:3,
-slidesToScroll:1,
-autoplay:true,
-autoplaySpeed:3500,
-pauseOnHover:true,
-arrows:false,
-responsive:[
-{
-breakpoint:1200,
-settings:{
-slidesToShow:2,
-},
-},
-{
-breakpoint:768,
-settings:{
-slidesToShow:1,
-},
-},
-],
-}
+const [current,setCurrent]=useState(0)
+
+useEffect(()=>{
+
+const interval=setInterval(()=>{
+setCurrent((prev)=>(prev+1)%testimonials.length)
+},3500)
+
+return()=>clearInterval(interval)
+
+},[])
 
 return(
+
 <section className="py-14 md:py-20 bg-amber-50/30 overflow-hidden">
 
 <div className="container mx-auto px-4 sm:px-6 lg:px-8">
 
-<div className="text-center mb-10 md:mb-14">
+<div className="text-center mb-10 md:mb-12">
 
-<p className="text-xs sm:text-sm uppercase tracking-[0.25em] text-black mb-3">
+<p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-black mb-3">
 Trusted by Tea Lovers
 </p>
 
@@ -93,108 +77,65 @@ Hear from tea lovers across India who made PUSHAAN part of their daily wellness 
 
 </div>
 
-<div className="testimonial-slider">
+<div className="max-w-xl mx-auto">
 
-<Slider {...settings}>
+<div className="bg-white border border-amber-100 rounded-[28px] p-5 md:p-7 shadow-sm transition-all duration-500">
 
-{testimonials.map((t)=>(
-<div key={t.id} className="px-2 md:px-3 py-2">
-
-<div className="bg-white border border-amber-100 rounded-[28px] p-5 sm:p-7 shadow-sm hover:shadow-xl transition duration-300 h-[340px] sm:h-[320px] flex flex-col justify-between">
-
-<div>
-
-<div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-amber-100 flex items-center justify-center mb-5">
-<Quote className="w-6 h-6 sm:w-7 sm:h-7 text-amber-900"/>
+<div className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-amber-100 flex items-center justify-center mb-5">
+<Quote className="w-6 h-6 md:w-7 md:h-7 text-amber-900"/>
 </div>
 
-<p className="text-gray-700 text-sm sm:text-[15px] leading-7 line-clamp-6">
-“{t.quote}”
+<p className="text-gray-700 leading-7 md:leading-8 text-[15px] md:text-base mb-7 break-words">
+“{testimonials[current].quote}”
 </p>
 
-</div>
-
-<div className="flex items-center gap-4 pt-6">
+<div className="flex items-center gap-4 pt-5 border-t border-amber-100">
 
 <img
-src={t.image}
-alt={t.name}
-className="w-14 h-14 sm:w-16 sm:h-16 rounded-full object-cover border-2 border-amber-100 shrink-0"
+src={testimonials[current].image}
+alt={testimonials[current].name}
+className="w-12 h-12 md:w-14 md:h-14 rounded-full object-cover border-2 border-amber-100 shrink-0"
 />
 
 <div className="min-w-0">
-<h4 className="font-bold text-black text-base sm:text-lg leading-tight truncate">
-{t.name}
+
+<h4 className="font-bold text-black text-base md:text-lg leading-tight break-words">
+{testimonials[current].name}
 </h4>
 
-<p className="text-xs sm:text-sm text-gray-500 truncate">
-{t.title}
+<p className="text-xs md:text-sm text-gray-500 break-words mt-1">
+{testimonials[current].title}
 </p>
-</div>
 
 </div>
 
 </div>
 
 </div>
+
+<div className="flex justify-center items-center gap-2 mt-6">
+
+{testimonials.map((_,index)=>(
+
+<button
+key={index}
+onClick={()=>setCurrent(index)}
+className={`transition-all duration-300 rounded-full ${
+current===index
+?"w-6 h-2 bg-amber-900"
+:"w-2 h-2 bg-amber-200"
+}`}
+/>
+
 ))}
 
-</Slider>
-
 </div>
 
 </div>
 
-<style jsx global>{`
-.testimonial-slider .slick-track{
-display:flex !important;
-}
-
-.testimonial-slider .slick-slide{
-height:inherit !important;
-}
-
-.testimonial-slider .slick-slide > div{
-height:100%;
-}
-
-.testimonial-slider .slick-list{
-margin:0 -6px;
-padding-bottom:20px;
-}
-
-.testimonial-slider .slick-dots{
-bottom:-10px;
-}
-
-.testimonial-slider .slick-dots li button:before{
-font-size:10px;
-color:#78350f;
-opacity:.35;
-}
-
-.testimonial-slider .slick-dots li.slick-active button:before{
-color:#78350f;
-opacity:1;
-}
-
-@media(max-width:768px){
-
-.testimonial-slider .slick-list{
-margin:0;
-}
-
-}
-
-@media(max-width:640px){
-
-.testimonial-slider .slick-slide{
-padding:0 2px;
-}
-
-}
-`}</style>
+</div>
 
 </section>
+
 )
 }
