@@ -11,8 +11,8 @@ export default function CompanyProfilePage() {
         {/* Banner */}
         <section className="bg-primary py-12 text-white">
           <div className="container-custom">
-            <h1 className="text-white mb-2">Company Profile</h1>
-            <p className="text-gray-300 text-sm font-bold uppercase tracking-widest">Our Heritage & Evolution</p>
+            <h1 className="text-white mb-2">Green Header Banner</h1>
+            <p className="text-gray-300 text-sm font-bold uppercase tracking-widest">Our Legacy, Sourcing & Operational Footprint</p>
           </div>
         </section>
 
@@ -21,21 +21,24 @@ export default function CompanyProfilePage() {
           <div className="container-custom">
             <div className="flex flex-col md:flex-row gap-12 items-center">
               <div className="md:w-1/2">
-                <h2 className="mb-6">About Parth Seeds Private Limited</h2>
+                <h2 className="mb-6">A CLOSER LOOK AT OUR NARRATIVE</h2>
                 <div className="w-16 h-1 bg-accent mb-8"></div>
                 <div className="space-y-6 text-gray-600 leading-relaxed">
                   <p>
-                    Parth Seeds Private Limited is a certified agricultural company headquartered in Satna, Madhya Pradesh. We specialize in high-quality hybrid seeds, crop protection products, bio-fertilizers, and agricultural inputs for farming communities across Madhya Pradesh, Chhattisgarh, and Jharkhand.
+                    Pushaan Tea is a certified, premium direct-to-consumer beverage brand proudly headquartered at A12, Road No 3, near evening news, Sudarshanpura, Bais Godam, Jaipur, Rajasthan 302006. We specialize in sourcing, expert blending, and preserving high-quality estate teas, herbal infusions, premium wellness green teas, and curated collections for a global community of tea lovers.
+
                   </p>
                   <p>
-                    Our story begins in 2014, when our co-founders started direct field operations with a single purpose — to bring better seeds and honest dealing to Indian farmers. Over the next 11 years, that ground-level commitment shaped our product knowledge, our values, and our understanding of what farmers truly need.
+                   Our story begins with a simple, beautiful purpose—to eliminate the traditional, inefficient supply chain layers and bring better, unadulterated tea and honest pricing to households worldwide. Over the years, this deep-rooted commitment to quality has shaped our products, our core company values, and our deep understanding of a great tea experience.
+
                   </p>
                   <p>
-                    On September 5, 2025, we were officially incorporated as Parth Seeds Private Limited (CIN: U46692MP2025PTC078819). On January 7, 2026, we received Startup India recognition from DPIIT (Certificate No. DIPP237743), valid through September 4, 2035, for our work in the Agriculture and Organic Agriculture sectors.
+                    Our strict adherence to global food safety and quality standards ensures that everything from sorting to outer packaging leaves no room for compromise. Our facilities cater to preserving the delicate, natural aromatic oils of the leaf from the moment it is plucked until it reaches your doorstep.
+
                   </p>
-                  <p>
+                  {/* <p>
                     Our ISO 9001:2015 certification, issued by Integral Certification Ltd., covers the retail and wholesale of agricultural products — including seeds, fertilizers, pesticides, herbicides, insecticides, crop protection products, organic inputs, and related agricultural products.
-                  </p>
+                  </p> */}
                 </div>
               </div>
               <div className="md:w-1/2">
@@ -57,31 +60,35 @@ export default function CompanyProfilePage() {
         <section className="section-padding bg-muted/30">
           <div className="container-custom">
             <div className="section-title">
-              <h2>Our Achievements</h2>
+              <h2>MILESTONES WE ARE PROUD OF</h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               <div className="standard-card">
-                <h4 className="text-primary mb-4 uppercase text-sm tracking-wider">Startup India Recognition</h4>
+                <h4 className="text-primary mb-4 uppercase text-sm tracking-wider">GLOBAL ECO-RECOGNITION</h4>
                 <p className="text-xs text-gray-500 leading-relaxed">
-                  Recognized by DPIIT, Ministry of Commerce & Industry, Government of India. Certificate No. DIPP237743. Issued: January 7, 2026. Valid through: September 4, 2035. Sector: Agriculture & Organic Agriculture.
+                  Successfully launched carbon-neutral initiatives across our operational footprints, protecting the environment that nurtures our crops.
+
                 </p>
               </div>
               <div className="standard-card">
-                <h4 className="text-primary mb-4 uppercase text-sm tracking-wider">ISO 9001:2015 Certified</h4>
+                <h4 className="text-primary mb-4 uppercase text-sm tracking-wider">GLOBAL FLAVOR ACCOLADES</h4>
                 <p className="text-xs text-gray-500 leading-relaxed">
-                  Certified by Integral Certification Ltd. covering the full scope of agricultural retail and wholesale — seeds, fertilizers, pesticides, herbicides, insecticides, crop protection, organic inputs, and related products.
+                 Celebrated globally and featured prominently in Oprah's Favorite Things in 2018 as a top-tier premium tea choice.
+
                 </p>
               </div>
               <div className="standard-card">
-                <h4 className="text-primary mb-4 uppercase text-sm tracking-wider">11+ Years of Farmer Trust</h4>
+                <h4 className="text-primary mb-4 uppercase text-sm tracking-wider">6 MILLION TRUSTED HOMES</h4>
                 <p className="text-xs text-gray-500 leading-relaxed">
-                  Since 2014, we have built lasting relationships with farmers across MP, Chhattisgarh, and Jharkhand through consistent quality and honest dealings.
+                 Built on an undeniable foundation of customer trust, comforting over 6+ million tea lovers worldwide with consistent flavor profiles.
+
                 </p>
               </div>
               <div className="standard-card">
-                <h4 className="text-primary mb-4 uppercase text-sm tracking-wider">Three Active States</h4>
+                <h4 className="text-primary mb-4 uppercase text-sm tracking-wider">INTERNATIONAL DISTRIBUTION</h4>
                 <p className="text-xs text-gray-500 leading-relaxed">
-                  Currently serving farming communities across Madhya Pradesh, Chhattisgarh, and Jharkhand with a structured expansion plan for pan-India reach.
+                  Actively operating a massive international distribution model, bringing fresh premium Indian teas to kitchens around the world.
+
                 </p>
               </div>
             </div>

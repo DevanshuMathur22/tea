@@ -1,0 +1,151 @@
+"use client"
+
+import {motion} from "framer-motion"
+import Link from "next/link"
+
+const categories=[
+{id:1,title:"Shree Kadak",image:"/ctc.jpg",description:"18 Count (Pack of 6) | 108 Total Tea Bags"},
+{id:2,title:"Divine UP",image:"/divine_up.jpg",description:"18 Count (Pack of 6) | 108 Total Tea Bags"},
+{id:3,title:"Royal Rajasthan",image:"/RR.jpg",description:"18 Count (Pack of 6) | 108 Total Tea Bags"},
+{id:4,title:"Aamchi Mumbai",image:"/AM.jpg",description:"20 Count (Pack of 6) | 120 Total Tea Bags"},
+]
+
+const infoSections=[
+{id:1,title:"Rooted in the Tea Gardens",description:"Pushaan Tea begins its journey right here, in the heart of lush green tea gardens where skilled hands carefully pluck the finest leaves. These gardens are more than just fields — they are home to traditions, families, and generations who dedicate their lives to nurturing tea. At Pushaan, we believe in honoring their hard work by ensuring fair practices, sustainable growth, and unwavering quality. Every packet of Pushaan Tea you hold carries with it the essence of these gardens, the smiles of the people behind it, and the purity of nature itself.",image:"/factory.jpg",reverse:false},
+
+{id:2,title:"Machinery",description:"Our high-tech machinery is at the heart of our production process. We use precision-engineered equipment for withering, rolling, drying, and blending, which allows us to maintain uniform quality across every batch. The machines are regularly inspected and maintained to guarantee optimal performance, reducing waste and preserving the integrity of the tea leaves. Automation in certain processes ensures speed without compromising quality, while sensitive stages are carefully handled by skilled technicians to maintain the traditional touch that makes our teas unique.",image:"/machinery.png",reverse:true},
+
+{id:3,title:"Storage",description:"Proper storage is crucial to preserving the freshness, aroma, and flavor of our teas. Our storage facilities are climate-controlled to maintain optimal temperature and humidity, preventing any deterioration. Each type of tea has its dedicated storage section, clearly labeled and monitored to ensure batch traceability. We follow strict hygiene protocols, and storage areas are routinely sanitized. Additionally, we use eco-friendly, airtight packaging materials that maintain tea quality from our factory to your cup.",image:"/storage1.png",reverse:false},
+
+{id:4,title:"Hygiene & Working",description:"Hygiene and cleanliness are at the core of our production process. All staff are trained in proper food handling and hygiene practices. Our working areas are regularly sanitized, and machinery is cleaned multiple times a day to prevent contamination. Protective clothing, gloves, and masks are mandatory for all personnel in production zones. We follow strict international standards for workplace safety and hygiene, ensuring that every product leaving our factory is safe, high-quality, and prepared with care. Employee wellness programs ensure a healthy and motivated workforce, further contributing to quality and consistency.",image:"/working.png",reverse:true},
+
+{id:5,title:"Testing & Quality",description:"At Pushaan Tea, we believe that great tea deserves great packaging. Our packaging process is designed to lock in freshness and aroma until the very last sip. Each batch undergoes multiple rounds of quality checks to ensure consistency in flavor, color, and fragrance. We use food-grade, eco-friendly materials that not only protect the tea but also reflect our commitment to sustainability. Every pouch and box is sealed with care, ensuring that when you open a pack of Pushaan Tea, you experience purity straight from the source.",image:"/testing.png",reverse:false},
+
+{id:6,title:"Trusted by Generations",description:"Pushaan Tea stands as a symbol of trust, purity, and tradition. Over the years, we’ve built lasting relationships with our customers by delivering authentic flavors and uncompromised quality. Families across generations have chosen Pushaan Tea as a part of their daily life — a comforting ritual that brings people together. Our brand’s journey is guided by transparency, integrity, and a deep respect for nature and community. When you choose Pushaan, you choose a heritage of trust that continues to grow, cup after cup.",image:"/team.jpg",reverse:true},
+]
+
+export function CategorySection(){
+return(
+<section className="bg-gradient-to-b from-white to-amber-50/30 overflow-hidden">
+
+<div className="container mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-16">
+
+<motion.div
+initial={{opacity:0,y:20}}
+whileInView={{opacity:1,y:0}}
+transition={{duration:.6}}
+viewport={{once:true}}
+className="text-center mb-12 md:mb-14"
+>
+
+<p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-gray-800 mb-3 font-medium">
+SOMETHING FOR EVERYONE
+</p>
+
+<h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-amber-700 leading-tight">
+Shop by Category
+</h2>
+
+</motion.div>
+
+<div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-8 md:gap-10 max-w-7xl mx-auto">
+
+{categories.map((category,index)=>(
+<Link key={category.id} href="/shop">
+
+<motion.div
+initial={{opacity:0,y:30}}
+whileInView={{opacity:1,y:0}}
+transition={{duration:.6,delay:index*.15}}
+viewport={{once:true}}
+whileHover={{y:-6}}
+className="group cursor-pointer text-center"
+>
+
+<div className="relative w-full max-w-[320px] mx-auto aspect-[3/4] overflow-hidden bg-[#00492C] shadow-2xl rounded-t-[180px] mb-5 md:mb-6">
+
+<img
+src={category.image}
+alt={category.title}
+className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+/>
+
+</div>
+
+<h3 className="text-xl sm:text-2xl font-bold text-gray-900 tracking-wide">
+{category.title}
+</h3>
+
+<p className="text-gray-600 mt-2 text-sm leading-relaxed px-2">
+{category.description}
+</p>
+
+</motion.div>
+
+</Link>
+))}
+
+</div>
+
+</div>
+
+<div className="text-center mb-12 md:mb-16 px-4">
+
+<h3 className="text-2xl md:text-3xl font-bold text-black mb-4">
+Our Core Values
+</h3>
+
+<p className="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
+Every cup of PUSHAAN tea represents our commitment to quality, sustainability, and social impact
+</p>
+
+</div>
+
+<div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-20 space-y-20 md:space-y-24">
+
+{infoSections.map((section,index)=>(
+
+<motion.div
+key={section.id}
+className={`flex flex-col ${section.reverse?"md:flex-row-reverse":"md:flex-row"} items-center gap-10 md:gap-14`}
+initial={{opacity:0,y:40}}
+whileInView={{opacity:1,y:0}}
+transition={{duration:.6,delay:index*.08}}
+viewport={{once:true}}
+>
+
+<div className="w-full md:w-1/2 text-center md:text-left order-2 md:order-1">
+
+<h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-amber-700 mb-4 leading-tight">
+{section.title}
+</h3>
+
+<p className="text-gray-700 text-base sm:text-lg md:text-xl leading-relaxed break-words">
+{section.description}
+</p>
+
+</div>
+
+<div className="w-full md:w-1/2 order-1 md:order-2">
+
+<div className="relative w-full h-[260px] sm:h-[360px] md:h-[450px] overflow-hidden rounded-3xl bg-gray-100 shadow-xl">
+
+<img
+src={section.image}
+alt={section.title}
+className="w-full h-full object-cover rounded-3xl hover:scale-[1.03] transition duration-700"
+/>
+
+</div>
+
+</div>
+
+</motion.div>
+
+))}
+
+</div>
+
+</section>
+)
+}

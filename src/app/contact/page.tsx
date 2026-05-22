@@ -15,7 +15,7 @@ export default function ContactPage() {
     const message = formData.get("message") as string;
 
     const text = `*New Inquiry from Website*%0A%0A*Name:* ${name}%0A*Email:* ${email}%0A*Phone:* ${phone}%0A*Subject:* ${subject}%0A*Message:* ${message}`;
-    const whatsappNumber = "919752589664";
+    const whatsappNumber = "9197999 98662";
     window.open(`https://wa.me/${whatsappNumber}?text=${text}`, '_blank');
   };
 
@@ -47,12 +47,12 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-sm mb-2">REGISTERED OFFICE</h4>
                       <p className="text-xs text-gray-500 leading-relaxed font-bold uppercase tracking-wide">
-                        PARTH SEEDS PVT. LTD. <br />
-                        Infront of Dwivedi beej Bhandar, <br />
-                        JP road, shine library, beside of <br />
-                        pandey kirana store, near of sachchu <br />
-                        fruits & vegetables shop, Bagha, <br />
-                        Bagha Infront of, Satna, Madhya Pradesh 485001
+                      PUSHAAN TEA PVT. LTD. <br />
+                       A12, Rd No 3, near evening news, <br />
+                        Sudarshanpura, <br />
+                        Bais Godam, Jaipur,<br />
+                        Rajasthan 302006<br />
+                        
                       </p>
                     </div>
                   </div>
@@ -64,8 +64,8 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-sm mb-2">CALL US</h4>
                       <p className="text-xs text-gray-500 font-bold tracking-widest">
-                        +91 9752589664 <br />
-                        +91 9425979664 <br />
+                        +91-97999 98662 <br />
+                        {/* +91 9425979664 <br /> */}
                       </p>
                     </div>
                   </div>
@@ -77,8 +77,8 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-sm mb-2">EMAIL US</h4>
                       <p className="text-xs text-gray-500 font-bold tracking-widest">
-                        rohitt135@gmail.com (Personal) <br />
-                        parthaspl25@gmail.com (Company)
+                        {/* rohitt135@gmail.com (Personal) <br /> */}
+                       pushaan@greenleaftea.com(Company)
                       </p>
                     </div>
                   </div>

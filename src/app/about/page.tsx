@@ -21,16 +21,18 @@ export default function AboutPage() {
           <div className="container-custom">
             <div className="flex flex-col md:flex-row gap-12 items-center">
               <div className="md:w-1/2">
-                <h2 className="mb-6">Corporate Profile</h2>
+                <h2 className="mb-6">THE HEART OF EVERY CUP</h2>
                 <div className="w-16 h-1 bg-accent mb-8"></div>
                 <p className="text-gray-600 mb-6 leading-relaxed">
-                  Parth Seeds Private Limited is built on over a decade of real agricultural experience. Founded by Rohit Kumar Tiwari and Santosh Jaiswal, our journey began in 2014 through direct field operations across central India — working closely with farmers, understanding their needs, and delivering seeds that actually perform.
+                  PUSHAAN was founded in 2015 by Bala Sarda, a 4th generation tea entrepreneur, with a revolutionary vision: to make India's finest teas accessible to the world while ensuring freshness and quality at every step. Coming from a family deeply rooted in the tea industry, Bala witnessed the disconnect between tea gardens and consumers. His mission was to bridge this gap by creating a direct-to-consumer brand that celebrates India's rich tea heritage.
+                  </p>
+                <p className="text-gray-600 mb-6 leading-relaxed">
+                  By focusing on absolute freshness, we ensure that the natural richness of the leaves remains untouched. We don't believe in chemical additives or artificial enhancements; instead, we let the true essence of traditional harvesting tell its own story in your cup. Every package we seal is a testament to honest sourcing and meticulous curation.
+
                 </p>
                 <p className="text-gray-600 mb-6 leading-relaxed">
-                  By the time we officially incorporated on September 5, 2025, we had already spent 11 years building trust on the ground. On January 7, 2026, the Government of India formally recognized us as a Startup India entity under DPIIT (Certificate No. DIPP237743) — validating what our farmers already knew.
-                </p>
-                <p className="text-gray-600 mb-6 leading-relaxed">
-                  Today, we are an ISO 9001:2015 certified company operating across Madhya Pradesh, Chhattisgarh, and Jharkhand, offering a complete portfolio of hybrid seeds, bio-fertilizers, and crop protection products.
+                Today, PUSHAAN is a globally recognized, premium tea brand delivering a direct-to-consumer lifestyle experience. From full-bodied loose leaves to soothing green chai and curated wellness infusions, we make your daily tea ritual something to truly look forward to.
+
                 </p>
               </div>
               <div className="md:w-1/2">
@@ -53,25 +55,25 @@ export default function AboutPage() {
           <div className="container-custom">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
               <div className="standard-card">
-                <h3 className="mb-6 text-primary">Our Vision</h3>
+                <h3 className="mb-6 text-primary">REIMAGINING THE TEA EXPERIENCE</h3>
                 <p className="text-gray-600 leading-relaxed italic">
-                  &quot;To be a nationally trusted agricultural company — delivering certified quality seeds, innovative bio-solutions, and honest partnerships that help every farmer grow.&quot;
+                  &quot;To be a nationally trusted and globally recognized tea company — delivering certified quality leaves, innovative wellness infusions, and unwavering partner support that transforms lives from the ground up.&quot;
                 </p>
               </div>
               <div className="standard-card">
-                <h3 className="mb-6 text-primary">Our Mission</h3>
+                <h3 className="mb-6 text-primary">WHAT WE STRIVE FOR EVERY DAY</h3>
                 <ul className="space-y-4 text-gray-600 text-sm">
                   <li className="flex gap-3">
                     <span className="text-accent font-bold">•</span>
-                    <span>To supply high-yielding, quality-certified hybrid seeds suited to the agro-climatic conditions of central India and beyond.</span>
+                    <span> To supply premium, garden-fresh teas directly from India's iconic tea estates straight to consumers globally, removing unnecessary middle steps.</span>
                   </li>
                   <li className="flex gap-3">
                     <span className="text-accent font-bold">•</span>
-                    <span>To offer farmers a complete input solution — from field crops and vegetable seeds to bio-fertilizers and crop protection products — under one reliable brand.</span>
+                    <span>To offer tea lovers a complete, authentic selection of blends—from robust traditional milk chai to refreshing whole leaf green teas—under one trusted name.</span>
                   </li>
                   <li className="flex gap-3">
                     <span className="text-accent font-bold">•</span>
-                    <span>To expand our reach from MP, Chhattisgarh, and Jharkhand to all Indian states, and ultimately to global markets.</span>
+                    <span>To expand our global tea-loving community across 100+ countries, ensuring exceptional quality control, freshness, and value at every single stage.</span>
                   </li>
                 </ul>
               </div>
@@ -83,26 +85,26 @@ export default function AboutPage() {
         <section className="section-padding">
           <div className="container-custom">
             <div className="section-title">
-              <h2>Our Leadership</h2>
+              <h2>THE MINDS BEHIND THE BLENDS</h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
               <div className="standard-card text-center flex flex-col items-center">
                 <div className="w-32 h-32 bg-gray-200 rounded-full mb-6 flex items-center justify-center text-gray-400 font-bold text-2xl uppercase">
-                  RT
+                  BS
                 </div>
-                <h4 className="mb-2">Rohit Kumar Tiwari</h4>
-                <p className="text-xs text-primary font-bold uppercase tracking-widest mb-4">Co-Founder & Director</p>
+                <h4 className="mb-2">BALA SARDA</h4>
+                <p className="text-xs text-primary font-bold uppercase tracking-widest mb-4">FOUNDER & CEO</p>
                 <p className="text-sm text-gray-600 mb-4 leading-relaxed">
-                  With 11+ years of hands-on agricultural experience since 2014, Rohit brings deep field-level expertise and a farmer-first approach to every product and decision at Parth Seeds.
+                  A 4th generation tea entrepreneur who founded the brand to revolutionize the tea supply chain by bringing premium Indian teas directly from gardens to global consumers.
                 </p>
                 <div className="text-xs text-gray-500 font-medium">
-                  <p>Contact: +91 97525 89664</p>
-                  <p>rohit135@gmail.com (Personal)</p>
-                  <p>parthaspl25@gmail.com (Company)</p>
+                  <p>Contact:+91 97999 98662</p>
+                  {/* <p>rohit135@gmail.com (Personal)</p> */}
+                  <p>pushaan@greenleaftea.com(Company)</p>
                 </div>
               </div>
 
-              <div className="standard-card text-center flex flex-col items-center">
+              {/* <div className="standard-card text-center flex flex-col items-center">
                 <div className="w-32 h-32 bg-gray-200 rounded-full mb-6 flex items-center justify-center text-gray-400 font-bold text-2xl uppercase">
                   SJ
                 </div>
@@ -114,7 +116,7 @@ export default function AboutPage() {
                 <div className="text-xs text-gray-500 font-medium">
                   <p>Contact: +91 98933 32398</p>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </section>

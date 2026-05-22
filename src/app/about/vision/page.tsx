@@ -11,8 +11,8 @@ export default function VisionMissionPage() {
         {/* Banner */}
         <section className="bg-primary py-12 text-white">
           <div className="container-custom">
-            <h1 className="text-white mb-2">Vision & Mission</h1>
-            <p className="text-gray-300 text-sm font-bold uppercase tracking-widest">The Values That Have Guided Us Since 2014</p>
+            <h1 className="text-white mb-2">VISION & MISSION</h1>
+            <p className="text-gray-300 text-sm font-bold uppercase tracking-widest">The Foundations That Drive Our Brand Forward</p>
           </div>
         </section>
 
@@ -26,9 +26,9 @@ export default function VisionMissionPage() {
                     <Target size={32} />
                   </div>
                   <div>
-                    <h2 className="text-primary mb-6">Our Vision</h2>
+                    <h2 className="text-primary mb-6">OUR CULMINATING VISION</h2>
                     <p className="text-gray-600 leading-relaxed italic text-lg border-l-4 border-accent pl-6">
-                      &quot;To be a nationally trusted and globally recognized agricultural company — delivering quality seeds, innovative bio-solutions, and unwavering farmer support that transforms lives from the ground up.&quot;
+                      &quot;To be a globally recognized tea brand — delivering certified quality teas, innovative bio-solutions, and unwavering grower support that transforms lives from the ground up.&quot;
                     </p>
                   </div>
                 </div>
@@ -38,34 +38,35 @@ export default function VisionMissionPage() {
                     <Lightbulb size={32} />
                   </div>
                   <div>
-                    <h2 className="text-primary mb-6">Our Mission</h2>
+                    <h2 className="text-primary mb-6">OUR ESSENTIAL STRATEGIC GOALS
+</h2>
                     <ul className="space-y-6 text-gray-600">
                       <li className="flex gap-3">
                         <span className="text-accent font-bold">•</span>
                         <div>
-                          <h4 className="text-sm mb-1">QUALITY FIRST</h4>
-                          <p className="text-xs">To supply ISO 9001:2015 certified, high-yielding hybrid seeds and bio-products that consistently meet the needs of farmers across central India and beyond.</p>
+                          <h4 className="text-sm mb-1">UNCOMPROMISED BLENDS</h4>
+                          <p className="text-xs">To supply premium, certified fresh teas that consistently fulfill the color, body, and flavor expectations of tea connoisseurs every single season.</p>
                         </div>
                       </li>
                       <li className="flex gap-3">
                         <span className="text-accent font-bold">•</span>
                         <div>
-                          <h4 className="text-sm mb-1">FARMER PROSPERITY</h4>
-                          <p className="text-xs">To stand alongside farmers with reliable products, honest dealings, and practical on-ground support — ensuring a better harvest every single season.</p>
+                          <h4 className="text-sm mb-1">SUSTAINABLE HARVESTS</h4>
+                          <p className="text-xs">To stand alongside farm and tea garden communities with fair trade practices, helping improve local livelihoods while ensuring a better harvest every single season.</p>
                         </div>
                       </li>
                       <li className="flex gap-3">
                         <span className="text-accent font-bold">•</span>
                         <div>
-                          <h4 className="text-sm mb-1">COMPLETE AGRICULTURAL SOLUTION</h4>
-                          <p className="text-xs">To offer farmers everything they need under one roof — from hybrid seeds and bio-fertilizers to crop protection and soil nutrition products.</p>
+                          <h4 className="text-sm mb-1"> A COMPLETE INFUSION PALETTE</h4>
+                          <p className="text-xs">To offer consumers everything they need under one single roof—from high-density robust milk chais to refreshing green leaves and modern convenient tea bag formats.</p>
                         </div>
                       </li>
                       <li className="flex gap-3">
                         <span className="text-accent font-bold">•</span>
                         <div>
-                          <h4 className="text-sm mb-1">NATIONAL & GLOBAL REACH</h4>
-                          <p className="text-xs">To grow from our current base in MP, Chhattisgarh, and Jharkhand to every Indian state, and ultimately into international markets through export and import initiatives.</p>
+                          <h4 className="text-sm mb-1">CARRYING IT TO THE WORLD</h4>
+                          <p className="text-xs">To expand from our strong foundation in Rajasthan into every corner of the country, and ultimately introduce the pure taste of Indian heritage to international markets.</p>
                         </div>
                       </li>
                     </ul>
@@ -78,39 +79,39 @@ export default function VisionMissionPage() {
                 <div className="bg-muted p-10 border border-border">
                   <div className="flex gap-4 items-center mb-10">
                     <Heart size={28} className="text-accent" />
-                    <h3 className="text-primary m-0">Our Core Values</h3>
+                    <h3 className="text-primary m-0">GUIDING LAWS OF OUR BLENDING ROOM</h3>
                   </div>
                   <div className="space-y-10">
                     <div className="standard-card bg-white">
-                      <h4 className="text-sm mb-2 uppercase">Integrity</h4>
-                      <p className="text-xs text-gray-500">11 years in this industry is only possible through honest dealing. Every product, every partnership, and every promise at Parth Seeds is backed by complete transparency and accountability.</p>
+                      <h4 className="text-sm mb-2 uppercase">GENUINE SUSTAINABILITY</h4>
+                      <p className="text-xs text-gray-500">We're committed to sustainable farming practices and carbon-neutral operations to protect the earth that gives us our tea leaves.</p>
                     </div>
                     <div className="standard-card bg-white">
-                      <h4 className="text-sm mb-2 uppercase">Innovation</h4>
-                      <p className="text-xs text-gray-500">We continuously evolve our product portfolio and are actively working towards establishing dedicated R&D facilities, solar agriculture initiatives, and livestock nutrition solutions in the coming months.</p>
+                      <h4 className="text-sm mb-2 uppercase"> PREMIUM STANDARDS</h4>
+                      <p className="text-xs text-gray-500">Every tea is carefully sourced from the finest gardens and processed with love to retain pristine freshness.</p>
                     </div>
                     <div className="standard-card bg-white">
-                      <h4 className="text-sm mb-2 uppercase">Commitment</h4>
-                      <p className="text-xs text-gray-500">Both co-founders — Rohit Kumar Tiwari and Santosh Jaiswal — are personally involved at every level of the business. That direct ownership of quality is our strongest guarantee to every farmer and partner we serve.</p>
+                      <h4 className="text-sm mb-2 uppercase"> GLOBAL EXCELLENCE</h4>
+                      <p className="text-xs text-gray-500">Award-winning teas recognized by Oprah, Ellen, and tea connoisseurs globally for their superior taste profiles. </p>
                     </div>
                   </div>
                 </div>
 
                 <div className="bg-primary/5 p-10 border border-primary/10">
-                  <h3 className="text-primary mb-6 text-xl">Upcoming Initiatives (Coming 2026)</h3>
-                  <p className="text-sm text-gray-600 mb-6">As part of our next phase of growth, we are working towards:</p>
+                  <h3 className="text-primary mb-6 text-xl">OUR HISTORICAL PATHWAY</h3>
+                  <p className="text-sm text-gray-600 mb-6">2015 — PUSHAAN founded by Bala Sarda with a direct-to-consumer vision.</p>
                   <ul className="space-y-4 text-sm text-gray-600">
                     <li className="flex gap-3">
                       <span className="text-accent font-bold">•</span>
-                      <span>A dedicated <strong>R&D Center</strong> for new variety trials, soil testing, and nursery operations.</span>
+                      <span>2016 — First international shipment successfully delivered to the USA.</span>
                     </li>
                     <li className="flex gap-3">
                       <span className="text-accent font-bold">•</span>
-                      <span>A <strong>Solar Energy Agriculture Division</strong> to integrate renewable energy into farming for sustainable, cost-effective solutions.</span>
+                      <span>2019 — Successfully reached 1 million tea-loving customers globally.</span>
                     </li>
                     <li className="flex gap-3">
                       <span className="text-accent font-bold">•</span>
-                      <span>A <strong>Cattle Feed Division</strong> focused on livestock nutrition, quality feed, and health consultancy.</span>
+                      <span>2020 — Launched our official carbon-neutral initiative across international distribution networks.</span>
                     </li>
                   </ul>
                 </div>
